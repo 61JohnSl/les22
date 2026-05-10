@@ -1,0 +1,65 @@
+
+   body{
+   font-family: Arial, Helvetica, sans-serif;
+   background-color: #DEC384;
+} 
+
+    header{
+    min-height: 110px;
+    background-color: #767F9E;
+    color: #DEC384;
+    margin-bottom: 30px;
+    }  
+
+    img{
+    border-radius: 30%;
+    padding: 10px 5px;
+    width: 250px;
+    height: auto
+    }
+  
+    footer{
+    min-height: 200px;
+    background-color: #767F9E;
+    color: #DEC384;
+    font-style: italic;
+
+    }
+    .btn{
+        background-color: #DEC384;
+        color: #767F9E;
+     
+    }
+   
+   .btn:hover{
+    color: #DAA464;
+    background-color: #767F9E;
+   }
+  
+   .col1{
+    background-color:#DAA464;
+    color: #767F9E;
+    font-style: italic;
+    font-size: medium;
+  
+   }
+ 
+   .input-group-text{
+    background-color:#767F9E;
+    color: #DEC384;
+    min-width: 250px;
+   }
+   @media only screen and (min-with:600px) {
+    [class*="col"] {
+        float: left;
+        padding: 15px;
+    }
+    
+   }
+  
+
+   
+   
+   
+          
+      
